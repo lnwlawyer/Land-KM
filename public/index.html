@@ -2155,6 +2155,15 @@
     renderContentPagination();
     try {
       const documents = await loadAccessibleContentDocuments(reset);
+      if (reset) {
+        let pageCount = 1;
+        while (hasMoreAccessibleContents() && pageCount < 50) {
+          const more = await loadAccessibleContentDocuments(false);
+          if (!more.length) break;
+          documents.push(...more);
+          pageCount += 1;
+        }
+      }
       const merged = new Map((reset ? [] : contentItems).map(item => [item.id, item]));
       documents.forEach(item => merged.set(item.id, { id: item.id, ...item.data() }));
       const items = [...merged.values()]
