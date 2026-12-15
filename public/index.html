@@ -232,7 +232,31 @@
     @media(max-width:700px){.ingestion-form,.import-method-panel{grid-template-columns:minmax(0,1fr)}.ingestion-card,.evidence-card,.grounding-preview{padding:12px}.ingestion-workspace .source-actions,.import-preview .source-actions{display:grid;grid-template-columns:minmax(0,1fr)}.import-method-tabs{display:grid;grid-template-columns:minmax(0,1fr)}.import-method-tabs .btn{width:100%;min-height:44px}.ingestion-form input[type=file]{max-width:100%}}
   </style>
 <style id="groundedAcademicDraftStyles">.draft-workspace{display:grid;gap:16px;margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:12px;background:#fff;min-width:0}.draft-workspace[hidden]{display:none}.draft-workspace section{min-width:0}.draft-workspace h3{margin:12px 0 8px}.draft-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.draft-claims,.draft-sections{display:grid;gap:10px}.draft-claim{min-width:0;padding:12px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere}.draft-claim textarea,.draft-workspace textarea,.draft-workspace input{box-sizing:border-box;width:100%;max-width:100%;min-width:0}.draft-claim textarea,.draft-workspace textarea{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}.draft-supported{border-inline-start:5px solid #19765d}.draft-partial{border-inline-start:5px solid #9a6a00;background:#fffaf0}.draft-unsupported{border-inline-start:5px solid #a43b35;background:#fff6f5}.draft-citation,.draft-warning,.draft-edit-warning{overflow-wrap:anywhere;word-break:break-word}.draft-warning{padding:10px;border:1px solid #c8a75b;border-radius:8px;background:#fff8e6}.draft-edit-warning{font-weight:700;color:#793e08}.draft-workspace .source-actions{display:flex;flex-wrap:wrap;gap:8px}.draft-workspace pre{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;font:inherit}.draft-workspace details{min-width:0}@media(max-width:700px){.draft-workspace{padding:12px}.draft-workspace .source-actions{display:grid;grid-template-columns:minmax(0,1fr)}.draft-workspace .source-actions .btn{width:100%;min-height:44px;white-space:normal}}.provider-panel,.gateway-preview{display:grid;gap:12px;min-width:0;padding:14px;border:1px solid var(--line);border-radius:10px;background:#fff}.provider-panel[hidden],.gateway-preview[hidden]{display:none}.provider-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.provider-grid .field{min-width:0}.gateway-preview pre{max-height:360px;overflow:auto}@media(max-width:700px){.provider-panel,.gateway-preview{padding:12px}.provider-grid{grid-template-columns:minmax(0,1fr)}.gateway-preview pre{max-height:280px}}</style>
-<style id="pwaStyles">@supports(padding:env(safe-area-inset-top)){.topbar{padding-top:env(safe-area-inset-top);padding-left:max(15px,env(safe-area-inset-left));padding-right:max(15px,env(safe-area-inset-right))}}#pwaIosInstallHelp{margin:8px 16px;padding:10px 14px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-size:13px}#pwaInstallButton,#pwaIosHelpButton{white-space:nowrap}@media(max-width:700px){#pwaInstallButton,#pwaIosHelpButton{min-height:42px}.top-actions{gap:5px}}</style></head>
+<style id="pwaStyles">@supports(padding:env(safe-area-inset-top)){.topbar{padding-top:env(safe-area-inset-top);padding-left:max(15px,env(safe-area-inset-left));padding-right:max(15px,env(safe-area-inset-right))}}#pwaIosInstallHelp{margin:8px 16px;padding:10px 14px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-size:13px}#pwaInstallButton,#pwaIosHelpButton{white-space:nowrap}@media(max-width:700px){#pwaInstallButton,#pwaIosHelpButton{min-height:42px}.top-actions{gap:5px}}</style>
+<style id="minimalUxStyles">
+  .nav-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:0;cursor:pointer;text-align:left;font:inherit;color:var(--muted);padding:8px 10px;margin-top:8px;border-radius:8px}
+  .nav-toggle:hover{background:rgba(0,0,0,.04);color:var(--ink)}
+  .nav.collapsed{display:none}
+  .dashboard-hero .dashboard-actions{display:none}
+  .home-shortcut-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px!important}
+  .home-shortcut{padding:12px 14px!important}
+  .dashboard-categories{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))!important;gap:10px!important}
+  .dashboard-category{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;padding:12px 14px!important;border-radius:10px!important}
+  .dashboard-category small{color:var(--muted);font-weight:600;white-space:nowrap}
+  .dashboard-overview{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))!important;gap:10px!important}
+  .dashboard-stat{padding:12px 14px!important}
+  .search-mode-tabs{display:flex;gap:8px;margin:0 0 14px}
+  .search-mode-tabs button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;font:inherit;font-weight:600;color:var(--muted)}
+  .search-mode-tabs button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .law-toolbar-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+  .law-toolbar-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .law-row-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .law-row-actions .btn{white-space:nowrap;text-decoration:none}
+  .law-pagination{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 0;flex-wrap:wrap}
+  .law-pagination[hidden]{display:none}
+  @media(max-width:700px){.home-shortcut-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+</style>
+</head>
 <body>
 <script>
   (() => {
@@ -341,8 +365,8 @@
     <nav class="nav">
       <button class="active" data-view="home" data-title="หน้าแรก">⌂ หน้าแรก</button><button data-view="searchView" data-title="ค้นหาความรู้">⌕ ค้นหาความรู้</button><button data-view="knowledgeView" data-title="องค์ความรู้">◈ องค์ความรู้</button><button data-view="packagesView" data-title="ชุดองค์ความรู้">▣ ชุดองค์ความรู้</button><button data-view="lawsView" data-title="กฎหมายและหนังสือเวียน">⚖ กฎหมายและหนังสือเวียน</button><button data-view="judgmentsView" data-title="คำพิพากษา">▥ คำพิพากษา</button><button data-view="committeeDecisionsView" data-title="คำวินิจฉัยคณะกรรมการ">◉ คำวินิจฉัยคณะกรรมการ</button><button data-view="guidesView" data-title="คู่มือและแนวทางปฏิบัติ">▤ คู่มือและแนวทางปฏิบัติ</button><button data-view="learningView" data-title="บทเรียนออนไลน์">▷ บทเรียนออนไลน์</button><button data-view="qaView" data-title="ถาม–ตอบ">◎ ถาม–ตอบ</button><button data-view="savedView" data-title="รายการที่บันทึกไว้">♡ รายการที่บันทึกไว้</button>
     </nav>
-    <div class="nav-label">ผู้ดูแลระบบ</div>
-    <nav class="nav"><button data-view="manageView" data-title="จัดการเนื้อหา">☷ จัดการเนื้อหา <span style="margin-left:auto" class="tag orange">7 รอตรวจ</span></button><button data-view="packageManageView" data-title="จัดการชุดองค์ความรู้">▣ จัดการชุดองค์ความรู้</button><button data-view="gapDashboardView" data-title="Knowledge Gap Dashboard">◫ Knowledge Gap Dashboard</button><button data-view="categoryManageView" data-title="จัดการหมวดเนื้อหา">▦ จัดการหมวดเนื้อหา</button><button data-view="usersView" data-title="ผู้ใช้งานและสิทธิ">♙ ผู้ใช้งานและสิทธิ</button><button data-view="reportsView" data-title="รายงานการใช้งาน">▥ รายงานการใช้งาน</button><button data-view="governanceView" data-title="ศูนย์ควบคุมคุณภาพองค์ความรู้">✓ ศูนย์ควบคุมคุณภาพองค์ความรู้</button><button data-view="sourcesView" data-title="แหล่งข้อมูลและเอกสารอ้างอิง">▤ แหล่งข้อมูลและเอกสารอ้างอิง</button></nav>
+    <button type="button" class="nav-label nav-toggle" id="adminNavToggle" aria-expanded="false" aria-controls="adminNavList"><span>ผู้ดูแลระบบ</span><span class="nav-toggle-icon" aria-hidden="true">▸</span></button>
+    <nav class="nav collapsed" id="adminNavList"><button data-view="manageView" data-title="จัดการเนื้อหา">☷ จัดการเนื้อหา <span style="margin-left:auto" class="tag orange">7 รอตรวจ</span></button><button data-view="packageManageView" data-title="จัดการชุดองค์ความรู้">▣ จัดการชุดองค์ความรู้</button><button data-view="gapDashboardView" data-title="Knowledge Gap Dashboard">◫ Knowledge Gap Dashboard</button><button data-view="categoryManageView" data-title="จัดการหมวดเนื้อหา">▦ จัดการหมวดเนื้อหา</button><button data-view="usersView" data-title="ผู้ใช้งานและสิทธิ">♙ ผู้ใช้งานและสิทธิ</button><button data-view="reportsView" data-title="รายงานการใช้งาน">▥ รายงานการใช้งาน</button><button data-view="governanceView" data-title="ศูนย์ควบคุมคุณภาพองค์ความรู้">✓ ศูนย์ควบคุมคุณภาพองค์ความรู้</button><button data-view="sourcesView" data-title="แหล่งข้อมูลและเอกสารอ้างอิง">▤ แหล่งข้อมูลและเอกสารอ้างอิง</button></nav>
     <div class="account"><div class="avatar" id="userAvatar">P</div><div><b id="userName">ผู้ดูแลระบบ</b><small id="userEmail">ยังไม่ได้เข้าสู่ระบบ</small></div></div>
   </aside>
   <main>
@@ -369,8 +393,9 @@
 
       <section class="view" id="searchView">
         <div class="search-header"><button type="button" class="btn" id="searchBack">← กลับหน้าก่อน</button><h1>ค้นหาความรู้</h1><p>ค้นหาองค์ความรู้ กฎหมาย คำพิพากษา แนววินิจฉัย คู่มือ บทเรียน และคำถาม–คำตอบ</p><form class="search" id="resultSearch"><label class="sr-only" for="resultInput">คำค้นหา</label><input id="resultInput" value="" placeholder="ค้นหาชื่อเรื่อง เลขที่เอกสาร หมวด หรือคำสำคัญ…"><button class="btn primary" type="submit">ค้นหา</button><button class="btn" id="clearSearch" type="button" hidden>ล้างคำค้น</button></form></div>
-        <div class="side-card" aria-labelledby="libraryQuestionHeading"><h2 id="libraryQuestionHeading">ถามจากคลัง</h2><p>ค้นจากเนื้อหาที่เผยแพร่และข้อความหลักฐานที่ผู้ดูแลเลือกไว้ · สรุปผลด้วยการจัดอันดับและดึงข้อความแบบกำหนดผลแน่นอน ไม่ใช่การให้เหตุผลโดย AI</p><form id="libraryQuestionForm" class="search" style="max-width:none;border:1px solid var(--line);box-shadow:none"><label class="sr-only" for="libraryQuestionInput">คำถามจากคลัง</label><input id="libraryQuestionInput" maxlength="500" placeholder="พิมพ์คำถามจากองค์ความรู้ที่เผยแพร่"><button class="btn primary" type="submit">ถามจากคลัง</button></form><div id="libraryQuestionResults" class="search-state" role="status" aria-live="polite" hidden></div></div>
-        <div class="results-layout"><aside class="filters" style="display:block;position:static;height:auto"><h3>ตัวกรอง <span class="filter-count" id="filterCount">0</span></h3><div class="filter" style="padding-top:0;border:0"><b>หมวดเนื้อหา</b><div class="doc-meta" id="categoryFilterSummary">เลือกได้หลายหมวด</div><div class="category-picker"><label class="sr-only" for="categorySearch">ค้นหาหมวดเนื้อหา</label><input class="category-search" id="categorySearch" aria-label="ค้นหาหมวดเนื้อหา" placeholder="⌕ พิมพ์ค้นหาหมวด เช่น จำนอง"><div class="doc-meta" style="margin-bottom:6px">หมวดที่ใช้บ่อย</div><div class="popular-cats" id="popularCats"></div><div class="selected-wrap" id="selectedCats"></div><div class="category-box" id="categoryBox"></div></div></div><div class="filter"><b>ประเภทความรู้</b><div id="realTypeFilters"></div></div><div class="filter"><b>ปีที่ปรับปรุง</b><div id="realYearFilters"></div></div><div class="filter"><b>สถานะ</b><div id="realStatusFilters"></div></div><div class="filter-actions"><button class="btn" id="clearFilters" type="button" style="flex:1">ล้างทั้งหมด</button><button class="btn primary" id="applyFilters" type="button" style="flex:1">แสดงผล</button></div></aside>
+        <div class="search-mode-tabs" role="tablist" aria-label="โหมดการค้นหา"><button type="button" role="tab" aria-selected="true" class="active" id="searchModeDocsTab">ค้นหาเอกสาร</button><button type="button" role="tab" aria-selected="false" id="searchModeAskTab">ถามจากคลัง</button></div>
+        <div class="side-card" id="libraryQuestionCard" aria-labelledby="libraryQuestionHeading" hidden><h2 id="libraryQuestionHeading">ถามจากคลัง</h2><p>ค้นจากเนื้อหาที่เผยแพร่และข้อความหลักฐานที่ผู้ดูแลเลือกไว้ · สรุปผลด้วยการจัดอันดับและดึงข้อความแบบกำหนดผลแน่นอน ไม่ใช่การให้เหตุผลโดย AI</p><form id="libraryQuestionForm" class="search" style="max-width:none;border:1px solid var(--line);box-shadow:none"><label class="sr-only" for="libraryQuestionInput">คำถามจากคลัง</label><input id="libraryQuestionInput" maxlength="500" placeholder="พิมพ์คำถามจากองค์ความรู้ที่เผยแพร่"><button class="btn primary" type="submit">ถามจากคลัง</button></form><div id="libraryQuestionResults" class="search-state" role="status" aria-live="polite" hidden></div></div>
+        <div class="results-layout" id="searchResultsLayout"><aside class="filters" style="display:block;position:static;height:auto"><h3>ตัวกรอง <span class="filter-count" id="filterCount">0</span></h3><div class="filter" style="padding-top:0;border:0"><b>หมวดเนื้อหา</b><div class="doc-meta" id="categoryFilterSummary">เลือกได้หลายหมวด</div><div class="category-picker"><label class="sr-only" for="categorySearch">ค้นหาหมวดเนื้อหา</label><input class="category-search" id="categorySearch" aria-label="ค้นหาหมวดเนื้อหา" placeholder="⌕ พิมพ์ค้นหาหมวด เช่น จำนอง"><div class="doc-meta" style="margin-bottom:6px">หมวดที่ใช้บ่อย</div><div class="popular-cats" id="popularCats"></div><div class="selected-wrap" id="selectedCats"></div><div class="category-box" id="categoryBox"></div></div></div><div class="filter"><b>ประเภทความรู้</b><div id="realTypeFilters"></div></div><div class="filter"><b>ปีที่ปรับปรุง</b><div id="realYearFilters"></div></div><div class="filter"><b>สถานะ</b><div id="realStatusFilters"></div></div><div class="filter-actions"><button class="btn" id="clearFilters" type="button" style="flex:1">ล้างทั้งหมด</button><button class="btn primary" id="applyFilters" type="button" style="flex:1">แสดงผล</button></div></aside>
           <div><div class="results-head"><b>เรียงตามความเกี่ยวข้อง</b><select class="select" aria-label="เรียงผลการค้นหา"><option>เกี่ยวข้องมากที่สุด</option><option>ใหม่ที่สุด</option><option>เปิดอ่านมากที่สุด</option></select></div>
             <div class="doc-meta" id="resultsSummary" role="status" aria-live="polite"></div><div id="searchResultList" aria-busy="false"></div>
           </div></div>
@@ -378,7 +403,7 @@
 
       <section class="view" id="detailView"><div class="detail-wrap"><article class="detail"><button class="btn" id="back">← กลับไปผลการค้นหา</button><div style="margin-top:18px"><span class="tag">แนวทางปฏิบัติ</span> <span class="status">● ใช้บังคับ</span></div><h1>การจดทะเบียนโอนมรดกที่ดิน</h1><div class="detail-meta"><span>ปรับปรุงล่าสุด 9 กันยายน 2569</span><span>เจ้าของเนื้อหา: สำนักมาตรฐานการทะเบียนที่ดิน</span><span>เวอร์ชัน 3</span></div><div class="callout"><b>สรุปสาระสำคัญ</b><br>การโอนมรดกดำเนินการได้ทั้งกรณีมีและไม่มีผู้จัดการมรดก โดยเอกสาร ขั้นตอน และระยะเวลาดำเนินการแตกต่างกัน</div><div id="dynamicDetailBody"></div><section class="comments"><div class="section-title" style="margin:0 0 12px"><h2>ความคิดเห็นเกี่ยวกับเนื้อหา <span class="tag">2</span></h2><select class="select"><option>ล่าสุด</option><option>มีประโยชน์ที่สุด</option></select></div><div class="comment-compose"><textarea id="commentInput" rows="3" placeholder="แสดงความคิดเห็น เสนอแนะ หรือแจ้งจุดที่ควรปรับปรุง…"></textarea><div class="compose-actions"><button class="btn demo">📎 แนบไฟล์</button><label style="font-size:12px;color:var(--muted)"><input type="checkbox"> แจ้งเตือนเมื่อมีผู้ตอบกลับ</label><button class="btn primary" id="postComment" style="margin-left:auto">ส่งความคิดเห็น</button></div></div><div id="commentList"><div class="comment-item"><div class="avatar">ส</div><div><b>สมชาย ใจดี</b> <span class="doc-meta">• สำนักงานที่ดินจังหวัด • เมื่อวาน</span><p>เนื้อหาชัดเจนครับ ขอเสนอให้เพิ่มตัวอย่างกรณีมีผู้จัดการมรดกหลายคน</p><div class="comment-actions"><button class="helpful">♡ มีประโยชน์ 4</button><button class="reply-btn">ตอบกลับ</button><button class="demo">แก้ไข</button><button class="demo">ลบ</button><button class="demo">รายงาน</button></div></div></div><div class="comment-item reply"><div class="avatar" style="background:var(--brand)">ผ</div><div><b>ผู้ดูแลเนื้อหา</b> <span class="tag">เจ้าของเนื้อหา</span><p>รับข้อเสนอแนะแล้ว และจะเพิ่มเติมในการทบทวนเวอร์ชันถัดไป</p><div class="comment-actions"><button class="helpful">♡ มีประโยชน์ 2</button><button class="reply-btn">ตอบกลับ</button></div></div></div></div></section></article><div><div class="side-card"><h3>การดำเนินการ</h3><button class="btn primary">เปิดเอกสารต้นฉบับ</button><button class="btn save-action">☆ บันทึกไว้อ่าน</button><button class="btn" id="copyLink">⧉ คัดลอกลิงก์</button><button class="btn" id="reportContentIssue">⚑ แจ้งข้อมูลคลาดเคลื่อน</button></div><div class="side-card"><h3>เอกสารที่เกี่ยวข้อง</h3><div class="related">ประมวลกฎหมายแพ่งและพาณิชย์<br><small>บรรพ 6 มรดก</small></div><div class="related">แบบ ท.ด. 81<br><small>คำขอจดทะเบียนโอนมรดก</small></div><div class="related">หลักเกณฑ์การประกาศ 30 วัน</div></div></div></div></section>
 
-      <section class="view" id="lawsView"><div class="page-head"><div><h1>กฎหมายและหนังสือเวียน</h1><p>ค้นหา ตรวจสอบสถานะ และเชื่อมโยงเอกสารทางกฎหมาย</p></div><button class="btn primary demo">＋ เพิ่มเอกสารกฎหมาย</button></div><div class="tabs"><button class="active">ทั้งหมด</button><button>ประมวลกฎหมาย</button><button>พระราชบัญญัติ</button><button>พระราชกฤษฎีกา</button><button>พระราชกำหนด</button><button>กฎกระทรวง</button><button>ระเบียบ/คำสั่ง</button><button>หนังสือเวียน</button><button>หนังสือหารือ</button><button>แนววินิจฉัย</button></div><form class="search" style="max-width:none;border:1px solid var(--line);box-shadow:none;margin-bottom:16px"><input placeholder="ค้นหาเลขที่หนังสือ ชื่อเรื่อง มาตรา หรือคำสำคัญ…"><button>ค้นหา</button></form><div class="table-wrap"><table><thead><tr><th>ประเภท</th><th>เลขที่/ชื่อเรื่อง</th><th>วันที่</th><th>สถานะ</th><th>การดำเนินการ</th></tr></thead><tbody><tr><td><span class="tag orange">หนังสือเวียน</span></td><td><b>มท 0515.2/ว 19097</b><br><small>แนวทางตรวจสอบการถือครองที่ดินแทนคนต่างด้าว</small></td><td>25 ส.ค. 2569</td><td><span class="status">ใช้บังคับ</span></td><td><button class="btn open-detail">เปิดอ่าน</button></td></tr><tr><td><span class="tag">กฎกระทรวง</span></td><td><b>กฎกระทรวง ฉบับที่ 35</b><br><small>หลักเกณฑ์การจดทะเบียนสิทธิและนิติกรรม</small></td><td>พ.ศ. 2531</td><td><span class="status">ใช้บังคับ</span></td><td><button class="btn open-detail">เปิดอ่าน</button></td></tr><tr><td><span class="tag">ประมวลกฎหมาย</span></td><td><b>ประมวลกฎหมายที่ดิน</b><br><small>หมวดการจดทะเบียนสิทธิและนิติกรรม</small></td><td>พ.ศ. 2497</td><td><span class="status">ใช้บังคับ</span></td><td><button class="btn open-detail">เปิดอ่าน</button></td></tr></tbody></table></div></section>
+      <section class="view" id="lawsView"><div class="page-head"><div><h1>กฎหมายและหนังสือเวียน</h1><p>ค้นหา ตรวจสอบสถานะ และเปิดอ่านเอกสารทางกฎหมาย</p></div><button class="btn primary demo">＋ เพิ่มเอกสารกฎหมาย</button></div><div class="tabs"><button class="active">ทั้งหมด</button><button>ประมวลกฎหมาย</button><button>พระราชบัญญัติ</button><button>พระราชกฤษฎีกา</button><button>พระราชกำหนด</button><button>กฎกระทรวง</button><button>ระเบียบ/คำสั่ง</button><button>หนังสือเวียน</button><button>หนังสือหารือ</button><button>แนววินิจฉัย</button></div><form class="search" style="max-width:none;border:1px solid var(--line);box-shadow:none;margin-bottom:12px"><input placeholder="ค้นหาเลขที่หนังสือ ชื่อเรื่อง มาตรา หรือคำสำคัญ…"><button>ค้นหา</button></form><div class="law-toolbar-meta"><span class="doc-meta" id="lawResultCount" role="status"></span><div class="law-toolbar-controls"><label class="sr-only" for="lawSortSelect">เรียงลำดับ</label><select class="select" id="lawSortSelect"><option value="newest">เรียง: ใหม่ที่สุด</option><option value="oldest">เรียง: เก่าที่สุด</option><option value="title">เรียง: ชื่อเรื่อง ก–ฮ</option><option value="docno">เรียง: เลขที่เอกสาร</option></select><button type="button" class="btn" id="lawClearFilters" hidden>ล้างตัวกรอง</button></div></div><div class="table-wrap"><table><thead><tr><th>ประเภท</th><th>เลขที่/ชื่อเรื่อง</th><th>วันที่</th><th>สถานะ</th><th>การดำเนินการ</th></tr></thead><tbody><tr><td><span class="tag orange">หนังสือเวียน</span></td><td><b>มท 0515.2/ว 19097</b><br><small>แนวทางตรวจสอบการถือครองที่ดินแทนคนต่างด้าว</small></td><td>25 ส.ค. 2569</td><td><span class="status">ใช้บังคับ</span></td><td><button class="btn open-detail">เปิดอ่าน</button></td></tr><tr><td><span class="tag">กฎกระทรวง</span></td><td><b>กฎกระทรวง ฉบับที่ 35</b><br><small>หลักเกณฑ์การจดทะเบียนสิทธิและนิติกรรม</small></td><td>พ.ศ. 2531</td><td><span class="status">ใช้บังคับ</span></td><td><button class="btn open-detail">เปิดอ่าน</button></td></tr><tr><td><span class="tag">ประมวลกฎหมาย</span></td><td><b>ประมวลกฎหมายที่ดิน</b><br><small>หมวดการจดทะเบียนสิทธิและนิติกรรม</small></td><td>พ.ศ. 2497</td><td><span class="status">ใช้บังคับ</span></td><td><button class="btn open-detail">เปิดอ่าน</button></td></tr></tbody></table></div><div class="law-pagination" id="lawPagination" hidden></div></section>
 
       <section class="view" id="guidesView"><div class="page-head"><div><h1>คู่มือและแนวทางปฏิบัติ</h1><p>ขั้นตอน Checklist แบบฟอร์ม และสื่อการเรียนรู้สำหรับผู้ปฏิบัติงาน</p></div><button class="btn primary demo">＋ เพิ่มคู่มือ</button></div><div class="guide-toolbar"><label>กรองตามหมวดเนื้อหา</label><div class="multi-dropdown"><button class="dropdown-trigger" id="guideCategoryTrigger"><span id="guideTriggerText">ทุกหมวดเนื้อหา</span><span>⌄</span></button><div class="dropdown-panel" id="guideDropdown"><input class="category-search" id="guideCategorySearch" placeholder="⌕ ค้นหาหมวด เช่น ขาย จำนอง มรดก"><div class="guide-selected" id="guideSelected"></div><div class="doc-meta">เลือกได้หลายหมวด</div><div class="guide-category-grid" id="guideCategoryGrid"></div><div class="filter-actions"><button class="btn" id="guideClear">ล้างทั้งหมด</button><button class="btn primary" id="guideApply" style="margin-left:auto">แสดงคู่มือ</button></div></div></div><select class="select" id="guideType"><option>สื่อทุกประเภท</option><option>ขั้นตอนปฏิบัติงาน</option><option>Checklist</option><option>แบบฟอร์ม</option><option>สื่อการเรียนรู้</option></select><span class="guide-result-label" id="guideResultCount">พบ 113 รายการ</span></div><div class="category-grid" style="grid-template-columns:repeat(4,1fr);margin-bottom:20px"><button class="category"><span>🧭</span><b>ขั้นตอนปฏิบัติงาน</b><small>34 คู่มือ</small></button><button class="category"><span>☑️</span><b>Checklist</b><small>18 รายการ</small></button><button class="category"><span>🗂️</span><b>แบบฟอร์ม</b><small>45 แบบ</small></button><button class="category"><span>🎬</span><b>สื่อการเรียนรู้</b><small>16 บทเรียน</small></button></div><div class="panel"><div class="panel-head"><span id="guideListTitle">คู่มือปรับปรุงล่าสุด</span><select class="select"><option>ใหม่ที่สุด</option><option>ใช้บ่อยที่สุด</option><option>ก–ฮ</option></select></div><div class="doc open-detail"><div class="file">PDF</div><div><div class="doc-title">คู่มือการจดทะเบียนโอนมรดก</div><div class="doc-meta">หมวดมรดก • ฉบับปรับปรุง กันยายน 2569 • 24 หน้า</div></div><button class="save">☆</button></div><div class="doc"><div class="file">✓</div><div><div class="doc-title">Checklist การสอบสวนนิติบุคคลที่มีผู้ถือหุ้นต่างด้าว</div><div class="doc-meta">หมวดคนต่างด้าว • ปรับปรุง 6 กันยายน 2569 • ดาวน์โหลดได้</div></div><button class="save">☆</button></div><div class="doc"><div class="file">▶</div><div><div class="doc-title">บทเรียน: การปิดประกาศ 30 วัน</div><div class="doc-meta">หมวดงานทะเบียน • วิดีโอ 18 นาที • แบบทดสอบ 10 ข้อ</div></div><button class="save">☆</button></div></div></section>
 
@@ -847,11 +872,13 @@
       group => {
         activeLawCategoryGroup = group;
         activeLawCategoryId = '';
+        activeLawPage = 1;
         renderLawCategoryCards();
         renderLawRows();
       },
       categoryId => {
         activeLawCategoryId = categoryId;
+        activeLawPage = 1;
         renderLawRows();
       },
       'เอกสาร'
@@ -2937,13 +2964,22 @@
     const list = document.getElementById('dashboardCategoriesList');
     if (!section || !list) return;
     list.replaceChildren();
-    categoriesData.forEach(category => {
-      const id = category.category_id || category.id;
-      if (!id) return;
-      const button = document.createElement('button'); button.type = 'button'; button.className = 'dashboard-category';
-      button.textContent = category.category_name || id;
-      button.onclick = () => showCategoryResults({ id, name: button.textContent }); list.appendChild(button);
-    });
+    const published = contentItems.filter(item => item.workflow_status === 'published');
+    categoriesData
+      .map((category, index) => {
+        const id = category.category_id || category.id;
+        const count = id ? published.filter(item => item.category_id === id).length : 0;
+        return { category, id, count, order: Number(category.display_order ?? index) };
+      })
+      .filter(entry => entry.id && entry.count > 0)
+      .sort((a, b) => b.count - a.count || a.order - b.order)
+      .slice(0, 12)
+      .forEach(({ category, id, count }) => {
+        const button = document.createElement('button'); button.type = 'button'; button.className = 'dashboard-category';
+        button.textContent = category.category_name || id;
+        button.title = `${category.category_group || 'หมวดทั่วไป'} (${count} รายการ)`;
+        button.onclick = () => showCategoryResults({ id, name: button.textContent }); list.appendChild(button);
+      });
     section.hidden = list.children.length === 0;
   }
 
@@ -4061,6 +4097,20 @@
     }
   }
 
+  let activeLawSort = 'newest';
+  let activeLawPage = 1;
+  const LAW_PAGE_SIZE = 25;
+
+  function lawSortTimestamp(law) {
+    const raw = law.document_date;
+    if (raw?.toDate) return raw.toDate().getTime();
+    if (typeof raw === 'string' && raw.trim()) {
+      const parsed = Date.parse(raw.trim());
+      if (!Number.isNaN(parsed)) return parsed;
+    }
+    return Number(law._content?.updated_at?.seconds || law.updated_at?.seconds || 0) * 1000;
+  }
+
   function renderLawRows() {
     const tbody = document.querySelector('#lawsView tbody');
     if (!tbody) return;
@@ -4090,11 +4140,41 @@
       ].flat().filter(Boolean).join(' ');
       return normalizeSearchText(searchable).includes(queryText);
     });
+    filtered.sort((a, b) => {
+      if (activeLawSort === 'oldest') return lawSortTimestamp(a) - lawSortTimestamp(b);
+      if (activeLawSort === 'title') {
+        const at = a._content?.title || a.official_title || a.document_no || '';
+        const bt = b._content?.title || b.official_title || b.document_no || '';
+        return at.localeCompare(bt, 'th');
+      }
+      if (activeLawSort === 'docno') {
+        return String(a.document_no || '').localeCompare(String(b.document_no || ''), 'th');
+      }
+      return lawSortTimestamp(b) - lawSortTimestamp(a);
+    });
+    const totalPages = Math.max(1, Math.ceil(filtered.length / LAW_PAGE_SIZE));
+    if (activeLawPage > totalPages) activeLawPage = totalPages;
+    if (activeLawPage < 1) activeLawPage = 1;
+    const startIdx = (activeLawPage - 1) * LAW_PAGE_SIZE;
+    const pageItems = filtered.slice(startIdx, startIdx + LAW_PAGE_SIZE);
+
+    const countEl = document.getElementById('lawResultCount');
+    if (countEl) {
+      const scope = [activeLawCategoryGroup, activeLawType !== 'ทั้งหมด' ? activeLawType : ''].filter(Boolean).join(' · ');
+      countEl.textContent = filtered.length
+        ? `พบ ${filtered.length.toLocaleString('th-TH')} รายการ${scope ? ` (${scope})` : ''} · แสดงหน้า ${activeLawPage}/${totalPages}`
+        : 'ไม่พบรายการที่ตรงกับเงื่อนไข';
+    }
+    const clearBtn = document.getElementById('lawClearFilters');
+    if (clearBtn) {
+      clearBtn.hidden = !(activeLawCategoryGroup || activeLawCategoryId || activeLawType !== 'ทั้งหมด' || lawSearchText);
+    }
+
     tbody.innerHTML = '';
-    filtered.forEach(law => {
+    pageItems.forEach(law => {
         const content = law._content || {};
         const row = document.createElement('tr');
-        row.innerHTML = `<td><span class="tag orange"></span></td><td><b class="category-name"></b><br><small class="category-group"></small></td><td><b class="document-number"></b><br><small class="document-title"></small></td><td></td><td><span class="status"></span></td><td><button class="btn">เปิดอ่าน</button></td>`;
+        row.innerHTML = `<td><span class="tag orange"></span></td><td><b class="category-name"></b><br><small class="category-group"></small></td><td><b class="document-number"></b><br><small class="document-title"></small></td><td></td><td><span class="status"></span></td><td><div class="law-row-actions"><button class="btn">เปิดอ่าน</button></div></td>`;
         row.querySelector('.tag').textContent = law.law_type || 'กฎหมาย';
         const category = getCategoryDisplay(content.category_id || law.category_id);
         row.querySelector('.category-name').textContent = category.name || 'ไม่ระบุหมวด';
@@ -4103,6 +4183,7 @@
         row.querySelector('.document-title').textContent = content.title || law.legal_summary || '(ไม่มีชื่อเรื่อง)';
         row.children[3].textContent = law.document_date?.toDate ? law.document_date.toDate().toLocaleDateString('th-TH', { dateStyle: 'medium' }) : (law.document_date || '-');
         row.querySelector('.status').textContent = law.legal_status || 'ไม่ระบุสถานะ';
+        const fileUrl = content.source_url || law.full_text_url || law.file_url || law.storage_url || '';
         const target = Object.keys(content).length ? { ...content, _detail: law } : {
           id: law.content_id || law.id,
           content_id: law.content_id || law.id,
@@ -4110,15 +4191,26 @@
           workflow_status: 'published',
           title: law.official_title || law.document_no || '(ไม่มีชื่อเรื่อง)',
           summary: law.legal_summary || '',
-          source_url: law.full_text_url || law.file_url || law.storage_url || ''
+          source_url: fileUrl
         };
         const openLaw = () => openContentFromFirestore(target);
         row.querySelector('button').onclick = event => {
           event.stopPropagation();
           openLaw();
         };
+        if (fileUrl) {
+          const pdfLink = document.createElement('a');
+          pdfLink.className = 'btn';
+          pdfLink.href = fileUrl;
+          pdfLink.target = '_blank';
+          pdfLink.rel = 'noopener noreferrer';
+          pdfLink.textContent = 'ไฟล์ ↗';
+          pdfLink.title = 'เปิดไฟล์เอกสารต้นฉบับ';
+          pdfLink.onclick = event => event.stopPropagation();
+          row.querySelector('.law-row-actions').appendChild(pdfLink);
+        }
         row.onclick = event => {
-          if (!event.target.closest('button')) openLaw();
+          if (!event.target.closest('button, a')) openLaw();
         };
         row.onkeydown = event => {
           if (event.key === 'Enter' || event.key === ' ') {
@@ -4136,16 +4228,54 @@
         : 'ยังไม่มีข้อมูลกฎหมายใน Firestore';
       tbody.appendChild(row);
     }
+
+    const pager = document.getElementById('lawPagination');
+    if (pager) {
+      pager.replaceChildren();
+      pager.hidden = totalPages <= 1;
+      if (totalPages > 1) {
+        const prev = document.createElement('button');
+        prev.type = 'button';
+        prev.className = 'btn';
+        prev.textContent = '← ก่อนหน้า';
+        prev.disabled = activeLawPage <= 1;
+        prev.onclick = () => { activeLawPage -= 1; renderLawRows(); document.getElementById('lawsView')?.scrollIntoView({ behavior: 'smooth' }); };
+
+        const info = document.createElement('span');
+        info.className = 'doc-meta';
+        info.textContent = `หน้า ${activeLawPage} จาก ${totalPages} (${filtered.length} รายการ)`;
+
+        const next = document.createElement('button');
+        next.type = 'button';
+        next.className = 'btn';
+        next.textContent = 'ถัดไป →';
+        next.disabled = activeLawPage >= totalPages;
+        next.onclick = () => { activeLawPage += 1; renderLawRows(); document.getElementById('lawsView')?.scrollIntoView({ behavior: 'smooth' }); };
+
+        pager.append(prev, info, next);
+      }
+    }
   }
 
   function setupLawFilters() {
+    const visibleLaws = lawsData.filter(law => !isDecisionGuidanceType(law.law_type));
+    const typeCounts = new Map();
+    visibleLaws.forEach(law => {
+      const key = String(law.law_type || '').trim();
+      if (key) typeCounts.set(key, (typeCounts.get(key) || 0) + 1);
+    });
     const tabs = [...document.querySelectorAll('#lawsView .tabs button')];
     tabs.forEach(button => {
-      const type = button.textContent.trim();
+      const type = button.dataset.lawType || button.textContent.replace(/\s*\(\d+\)$/, '').trim();
+      button.dataset.lawType = type;
+      const count = type === 'ทั้งหมด' ? visibleLaws.length : (typeCounts.get(type) || 0);
+      button.textContent = `${type} (${count})`;
+      button.hidden = type !== 'ทั้งหมด' && count === 0;
       button.classList.toggle('active', type === activeLawType);
       button.setAttribute('aria-selected', String(type === activeLawType));
       button.onclick = () => {
         activeLawType = type;
+        activeLawPage = 1;
         tabs.forEach(item => {
           const selected = item === button;
           item.classList.toggle('active', selected);
@@ -4154,6 +4284,30 @@
         renderLawRows();
       };
     });
+    const sortSelect = document.getElementById('lawSortSelect');
+    if (sortSelect) {
+      sortSelect.value = activeLawSort;
+      sortSelect.onchange = () => {
+        activeLawSort = sortSelect.value;
+        activeLawPage = 1;
+        renderLawRows();
+      };
+    }
+    const clearBtn = document.getElementById('lawClearFilters');
+    if (clearBtn) {
+      clearBtn.onclick = () => {
+        activeLawType = 'ทั้งหมด';
+        activeLawCategoryGroup = '';
+        activeLawCategoryId = '';
+        lawSearchText = '';
+        activeLawPage = 1;
+        const inputEl = document.querySelector('#lawsView form.search input');
+        if (inputEl) inputEl.value = '';
+        setupLawFilters();
+        renderLawCategoryCards();
+        renderLawRows();
+      };
+    }
     const form = document.querySelector('#lawsView form.search');
     const input = form?.querySelector('input');
     if (!form || !input) return;
@@ -4161,10 +4315,12 @@
     form.onsubmit = event => {
       event.preventDefault();
       lawSearchText = input.value.trim();
+      activeLawPage = 1;
       renderLawRows();
     };
     input.oninput = () => {
       lawSearchText = input.value.trim();
+      activeLawPage = 1;
       renderLawRows();
     };
   }
@@ -10485,6 +10641,33 @@
     updateInstallControls();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname))) {
       window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {}), { once: true });
+    }
+    const adminToggle = document.getElementById('adminNavToggle');
+    const adminNav = document.getElementById('adminNavList');
+    if (adminToggle && adminNav) {
+      adminToggle.addEventListener('click', () => {
+        const collapsed = adminNav.classList.toggle('collapsed');
+        adminToggle.setAttribute('aria-expanded', String(!collapsed));
+        const icon = adminToggle.querySelector('.nav-toggle-icon');
+        if (icon) icon.textContent = collapsed ? '▸' : '▾';
+      });
+    }
+    const docsTab = document.getElementById('searchModeDocsTab');
+    const askTab = document.getElementById('searchModeAskTab');
+    const askCard = document.getElementById('libraryQuestionCard');
+    const resultsLayout = document.getElementById('searchResultsLayout');
+    if (docsTab && askTab && askCard && resultsLayout) {
+      const setMode = mode => {
+        const isAsk = mode === 'ask';
+        docsTab.classList.toggle('active', !isAsk);
+        askTab.classList.toggle('active', isAsk);
+        docsTab.setAttribute('aria-selected', String(!isAsk));
+        askTab.setAttribute('aria-selected', String(isAsk));
+        askCard.hidden = !isAsk;
+        resultsLayout.hidden = isAsk;
+      };
+      docsTab.addEventListener('click', () => setMode('docs'));
+      askTab.addEventListener('click', () => setMode('ask'));
     }
   })();
 </script>
